@@ -2,6 +2,13 @@
 
 **Windows 10 and 11 · Public edition 1.0.0 · .NET Framework 4.8 or later**
 
+> [!WARNING]
+> **Microsoft Edge download notice**
+>
+> **If Edge or your antivirus reports a virus or names a threat, do not run the file.** Leave protection enabled. [Report the warning](https://github.com/RapidFire-001/rapidfire-calibration-library/issues) with the exact message, file name and release version. Omit personal details and vehicle data.
+>
+> RapidFire Calibration Library 1.0.0 is unsigned. A message such as “isn’t commonly downloaded” refers to download reputation. A matching SHA-256 confirms the file matches this release but cannot establish that it is safe. [Microsoft’s SmartScreen guidance](https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation)
+
 Find a BIN by operating system, see which XDFs could go with it and open the original folder in Explorer. RapidFire starts empty and indexes the files you choose on your own computer.
 
 [**Download for Windows**](https://github.com/RapidFire-001/rapidfire-calibration-library/releases/download/v1.0.0/RapidFire-Calibration-Library.exe) · [**Read the illustrated handbook**](RapidFire-Calibration-Library-Guide.pdf) · [Release and checksums](https://github.com/RapidFire-001/rapidfire-calibration-library/releases/tag/v1.0.0)
