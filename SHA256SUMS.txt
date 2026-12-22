@@ -1,0 +1,2 @@
+3aa0666d4ea1c6cc107145324d93749fe21766630275759b0a2abca13932c1ae  RapidFire-Calibration-Library.exe
+adf27a6fb86b0f443d497f31051af955dd32e435aae7f9df57ca883af194a1fe  RapidFire-Calibration-Library-Guide.pdf
