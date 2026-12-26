@@ -13,6 +13,8 @@ Find a BIN by operating system, see which XDFs could go with it and open the ori
 
 [**Download for Windows**](https://github.com/RapidFire-001/rapidfire-calibration-library/releases/download/v1.0.0/RapidFire-Calibration-Library.exe) · [**Read the illustrated handbook**](RapidFire-Calibration-Library-Guide.pdf) · [Release and checksums](https://github.com/RapidFire-001/rapidfire-calibration-library/releases/tag/v1.0.0)
 
+[Application licence](LICENSE.txt) · Free for **personal, private, non-commercial use only**. Business use requires separate written permission from Rapid Fire. Third-party licences and your rights in your own files remain unchanged.
+
 ![RapidFire with three example BINs sharing one OS and two available definitions](main.png)
 
 *The screenshots use fictional examples. The download contains the application only.*
