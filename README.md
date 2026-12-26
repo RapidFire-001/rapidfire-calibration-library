@@ -11,17 +11,17 @@
 
 Find a BIN by operating system, see which XDFs could go with it and open the original folder in Explorer. RapidFire starts empty and indexes the files you choose on your own computer.
 
-[**Download for Windows**](https://github.com/RapidFire-001/rapidfire-calibration-library/releases/download/v1.0.0/RapidFire-Calibration-Library.exe) · [**Read the illustrated handbook**](RapidFire-Calibration-Library-Guide.pdf) · [Release and checksums](https://github.com/RapidFire-001/rapidfire-calibration-library/releases/tag/v1.0.0)
+[**Windows ZIP with licence**](https://github.com/RapidFire-001/rapidfire-calibration-library/releases/download/v1.0.0/RapidFire-Calibration-Library-with-licence.zip) · [**Read the illustrated handbook**](RapidFire-Calibration-Library-Guide.pdf) · [Release and checksums](https://github.com/RapidFire-001/rapidfire-calibration-library/releases/tag/v1.0.0)
 
 [Application licence](LICENSE.txt) · Free for **personal, private, non-commercial use only**. Business use requires separate written permission from Rapid Fire. Third-party licences and your rights in your own files remain unchanged.
 
 ![RapidFire with three example BINs sharing one OS and two available definitions](main.png)
 
-*The screenshots use fictional examples. The download contains the application only.*
+*The screenshots use fictional examples. The ZIP contains the app, the handbook and the licence. No calibration or definition files are supplied.*
 
 ## Start with your own files
 
-1. Download **RapidFire-Calibration-Library.exe** from the release assets. Save it in a permanent folder and open it. The Windows executable is unsigned. Compare its SHA-256 with [the published checksums](SHA256SUMS.txt) before use.
+1. Download the Windows ZIP and compare its SHA-256 with [the published checksums](SHA256SUMS.txt). Extract it to a permanent folder and open **RapidFire-Calibration-Library.exe**. The executable is unsigned. The [standalone EXE](https://github.com/RapidFire-001/rapidfire-calibration-library/releases/download/v1.0.0/RapidFire-Calibration-Library.exe) is also available.
 2. Choose **+ Link folder** to index a collection, or **+ Add files** for individual files. Use **Refresh** after adding files to a linked folder.
 3. Search for an OS, calibration ID, vehicle, controller, VIN or filename. A green OS comes from a BIN. A grey reference comes from the filename.
 4. Click a green OS number to compare the files that share it. Double-click a vehicle or file name to locate the original.
